@@ -1,4 +1,9 @@
-# `workspace`     **"THE CLI"**
+# Introduction to `workspace`
+
+
+## `workspace`     **"THE CLI"**
+
+
 The that help me contextualize and compartmentalize my Projects, Files and Helps me backup things without using Cloud Providers both redundantly and Safely. 
 
 ## Goals
