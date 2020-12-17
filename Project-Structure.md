@@ -1,4 +1,4 @@
-The Project is in Rust workspace and the intention is translate every part needed in Rust and not use any other language. i.e `Python`, `c/c++`, `JavaScript` etc.
+The Project is in Rust workspace and the intention is translate every part needed in **`Rust`** and not use any other language. i.e `Python`, `c/c++`, `JavaScript` etc.
 
 ## Probable Breakdown of the System.
 
